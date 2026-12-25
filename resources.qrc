@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/app.ico</file>
+        <file>resources/qr_wechat.png</file>
+        <file>resources/icons/app_icon.svg</file>
+        <file>resources/icons/refresh.svg</file>
+        <file>resources/icons/start.svg</file>
+        <file>resources/icons/stop.svg</file>
+        <file>resources/icons/clear.svg</file>
+        <file>resources/icons/save.svg</file>
+        <file>resources/icons/export.svg</file>
+        <file>resources/icons/send.svg</file>
+        <file>resources/icons/broadcast.svg</file>
+        <file>resources/icons/nic.svg</file>
+        <file>resources/icons/counter.svg</file>
+        <file>resources/icons/random.svg</file>
+        <file>resources/icons/filter.svg</file>
+        <file>resources/icons/clean.svg</file>
+        <file>resources/icons/network.svg</file>
+    </qresource>
+</RCC>

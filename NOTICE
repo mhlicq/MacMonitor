@@ -1,0 +1,13 @@
+MAC层数据收发系统 (MacMonitor)
+Copyright (C) 2026 mhlicq <mhlicq@163.com>
+
+This software is licensed under the GNU General Public License v3.0 (GPL-3.0-or-later).
+See the LICENSE file in the root directory for the full license text.
+
+Notice for Redistributors and Modifiers:
+1. You MUST retain this copyright notice and the LICENSE file in all copies
+   or substantial portions of the software.
+2. If you modify this software, you MUST clearly state your changes and the
+   date of modification.
+3. Any derivative work distributed to others MUST also be licensed under
+   GPL-3.0-or-later with complete corresponding source code made available.
