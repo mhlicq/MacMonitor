@@ -8,6 +8,8 @@
 
 ---
 
+[![Download MacMonitor.exe](https://img.shields.io/badge/⬇%20直接下载-MacMonitor.exe%20(Windows%20单文件)-0078D6?style=for-the-badge)](https://github.com/mhlicq/MacMonitor/releases/latest/download/MacMonitor.exe)
+
 ## ✨ 核心特性
 
 - **Wireshark 级抓包与分层解析**
