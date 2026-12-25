@@ -1,4 +1,8 @@
+简体中文 | [English](README_EN.md)
+
 # MacMonitor — MAC 层数据收发与网络分析工具
+
+[![Download MacMonitor.exe](https://img.shields.io/badge/⬇%20直接下载-MacMonitor.exe%20(Windows%20单文件)-0078D6?style=for-the-badge)](https://github.com/mhlicq/MacMonitor/releases/latest/download/MacMonitor.exe)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Qt](https://img.shields.io/badge/Qt-5.12%20MinGW64-41CD52.svg)](https://www.qt.io/)
@@ -7,8 +11,6 @@
 **MacMonitor** 是一款轻量级、Wireshark 风格的二层以太网抓包与多协议帧构造工具，基于 **C++ / Qt 5 + Npcap** 开发，实现在 **MAC 层直接进行数据捕获与发送（无需协议层）**，同时支持常见协议（UDP / 组播 / TCP / ARP）的快速封装与 Wireshark 级分层解析。
 
 ---
-
-[![Download MacMonitor.exe](https://img.shields.io/badge/⬇%20直接下载-MacMonitor.exe%20(Windows%20单文件)-0078D6?style=for-the-badge)](https://github.com/mhlicq/MacMonitor/releases/latest/download/MacMonitor.exe)
 
 ## ✨ 核心特性
 
@@ -29,23 +31,6 @@
   - 一键导出标准 `.pcap` 文件（Wireshark 100% 兼容）与 `.csv` 表格，支持实时流式写盘（`.dat`）。
 
 ---
-网络数据捕获
-<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/e9350bb0-6e96-4659-aaa6-b594184827ad" />
-
-
-网络数据发送
-<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/4d0d779a-f475-4428-a389-5b0d688d463e" />
-
-
-分栏模式
-<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/39c6764b-2c56-4926-ab61-69266d3a4287" />
-
-
-中英文切换
-<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/d7f47474-f991-4f80-b956-8c7b4fcde13a" />
-
-
-
 
 ## 🚀 快速开始
 
