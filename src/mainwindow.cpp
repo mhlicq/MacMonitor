@@ -485,7 +485,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
     // Row 0: Protocol Mode Selector
     m_lblProtoMode = new QLabel("发送协议 (Proto):", grpTx);
     m_lblProtoMode->setFixedWidth(110);
-    m_lblProtoMode->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    m_lblProtoMode->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_comboTxProto = new QComboBox(grpTx);
     m_comboTxProto->setItemDelegate(new QStyledItemDelegate(m_comboTxProto));
     m_comboTxProto->setSizeAdjustPolicy(QComboBox::AdjustToMinimumContentsLengthWithIcon);
@@ -504,7 +504,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
     // Row 1: Dst MAC & Broadcast
     m_lblDst = new QLabel("目的 MAC (Dst):", grpTx);
     m_lblDst->setFixedWidth(110);
-    m_lblDst->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    m_lblDst->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_editDstMac = new QLineEdit("FF:FF:FF:FF:FF:FF", grpTx);
     m_editDstMac->setPlaceholderText("例如: FF:FF:FF:FF:FF:FF");
     m_btnBcast = new QPushButton(" 广播", grpTx);
@@ -520,7 +520,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
     // Row 2: Src MAC & NIC MAC
     m_lblSrc = new QLabel("源 MAC (Src):", grpTx);
     m_lblSrc->setFixedWidth(110);
-    m_lblSrc->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    m_lblSrc->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_editSrcMac = new QLineEdit("00:11:22:33:44:55", grpTx);
     m_editSrcMac->setPlaceholderText("例如: 00:11:22:33:44:55");
     m_btnNicMac = new QPushButton(" 填网卡MAC", grpTx);
@@ -536,7 +536,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
     // Row 3: EtherType
     m_lblType = new QLabel("以太网类型 (Type):", grpTx);
     m_lblType->setFixedWidth(110);
-    m_lblType->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    m_lblType->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_comboEtherType = new QComboBox(grpTx);
     m_comboEtherType->setItemDelegate(new QStyledItemDelegate(m_comboEtherType));
     m_comboEtherType->setSizeAdjustPolicy(QComboBox::AdjustToMinimumContentsLengthWithIcon);
@@ -575,7 +575,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblUdpSrcIp = new QLabel("源 IP:", pageUdp);
     lblUdpSrcIp->setFixedWidth(110);
-    lblUdpSrcIp->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblUdpSrcIp->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_editUdpSrcIp = new QLineEdit("192.168.1.100", pageUdp);
     m_editUdpSrcIp->setMinimumWidth(60);
 
@@ -595,7 +595,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblUdpSrcPort = new QLabel("端口 / TTL:", pageUdp);
     lblUdpSrcPort->setFixedWidth(110);
-    lblUdpSrcPort->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblUdpSrcPort->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     QHBoxLayout *udpPortRow = new QHBoxLayout();
     udpPortRow->setSpacing(4);
     m_spinUdpSrcPort = new QSpinBox(pageUdp);
@@ -639,7 +639,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblTcpSrcIp = new QLabel("源 IP:", pageTcp);
     lblTcpSrcIp->setFixedWidth(110);
-    lblTcpSrcIp->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblTcpSrcIp->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_editTcpSrcIp = new QLineEdit("192.168.1.100", pageTcp);
     m_editTcpSrcIp->setMinimumWidth(60);
 
@@ -650,7 +650,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblTcpPorts = new QLabel("端口 / 序号:", pageTcp);
     lblTcpPorts->setFixedWidth(110);
-    lblTcpPorts->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblTcpPorts->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     QHBoxLayout *tcpPortRow = new QHBoxLayout();
     tcpPortRow->setSpacing(4);
     m_spinTcpSrcPort = new QSpinBox(pageTcp);
@@ -680,7 +680,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblTcpFlags = new QLabel("TCP 标志位:", pageTcp);
     lblTcpFlags->setFixedWidth(110);
-    lblTcpFlags->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblTcpFlags->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     QHBoxLayout *tcpFlagRow = new QHBoxLayout();
     tcpFlagRow->setSpacing(8);
     m_chkTcpSyn = new QCheckBox("SYN", pageTcp); m_chkTcpSyn->setChecked(true);
@@ -714,7 +714,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblArpOp = new QLabel("ARP 操作:", pageArp);
     lblArpOp->setFixedWidth(110);
-    lblArpOp->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblArpOp->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_comboArpOp = new QComboBox(pageArp);
     m_comboArpOp->setItemDelegate(new QStyledItemDelegate(m_comboArpOp));
     m_comboArpOp->setSizeAdjustPolicy(QComboBox::AdjustToMinimumContentsLengthWithIcon);
@@ -729,7 +729,7 @@ void MainWindow::setupTxPanel(QWidget *parent)
 
     QLabel *lblArpSIp = new QLabel("发送端 IP:", pageArp);
     lblArpSIp->setFixedWidth(110);
-    lblArpSIp->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+    lblArpSIp->setAlignment(Qt::AlignLeft | Qt::AlignVCenter);
     m_editArpSenderIp = new QLineEdit("192.168.1.100", pageArp);
     m_editArpSenderIp->setMinimumWidth(60);
 
@@ -2665,16 +2665,18 @@ void MainWindow::onGeneratePayloadCounter()
         m_datBanner->setVisible(false);
         m_editPayload->setReadOnly(false);
     }
-    QByteArray bytes;
-    for (int i = 0; i < 32; ++i) {
-        bytes.append(static_cast<char>(i & 0xFF));
-    }
-    m_radioAsciiPayload->blockSignals(true);
-    m_radioHexPayload->setChecked(true);
-    m_radioAsciiPayload->blockSignals(false);
     m_cachedHexBytes.clear();
-    m_asciiEditedByUser = false;
-    m_editPayload->setPlainText(bytes.toHex(' ').toUpper());
+    if (m_radioAsciiPayload && m_radioAsciiPayload->isChecked()) {
+        m_asciiEditedByUser = true;
+        m_editPayload->setPlainText("0123456789ABCDEFGHIJKLMNOPQRSTUV");
+    } else {
+        QByteArray bytes;
+        for (int i = 0; i < 32; ++i) {
+            bytes.append(static_cast<char>(i & 0xFF));
+        }
+        m_asciiEditedByUser = false;
+        m_editPayload->setPlainText(bytes.toHex(' ').toUpper());
+    }
 }
 
 void MainWindow::onGeneratePayloadRandom()
@@ -2685,16 +2687,25 @@ void MainWindow::onGeneratePayloadRandom()
         m_datBanner->setVisible(false);
         m_editPayload->setReadOnly(false);
     }
-    QByteArray bytes;
-    for (int i = 0; i < 64; ++i) {
-        bytes.append(static_cast<char>(QRandomGenerator::global()->bounded(256)));
-    }
-    m_radioAsciiPayload->blockSignals(true);
-    m_radioHexPayload->setChecked(true);
-    m_radioAsciiPayload->blockSignals(false);
     m_cachedHexBytes.clear();
-    m_asciiEditedByUser = false;
-    m_editPayload->setPlainText(bytes.toHex(' ').toUpper());
+    if (m_radioAsciiPayload && m_radioAsciiPayload->isChecked()) {
+        static const char kAsciiCharset[] = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
+        const int charsetLen = sizeof(kAsciiCharset) - 1;
+        QString out;
+        out.reserve(64);
+        for (int i = 0; i < 64; ++i) {
+            out.append(QLatin1Char(kAsciiCharset[QRandomGenerator::global()->bounded(charsetLen)]));
+        }
+        m_asciiEditedByUser = true;
+        m_editPayload->setPlainText(out);
+    } else {
+        QByteArray bytes;
+        for (int i = 0; i < 64; ++i) {
+            bytes.append(static_cast<char>(QRandomGenerator::global()->bounded(256)));
+        }
+        m_asciiEditedByUser = false;
+        m_editPayload->setPlainText(bytes.toHex(' ').toUpper());
+    }
 }
 
 void MainWindow::onStatsTimer()

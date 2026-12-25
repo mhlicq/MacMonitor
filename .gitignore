@@ -1,0 +1,30 @@
+# Build outputs
+debug/
+release/
+build_*/
+dist/
+Makefile*
+object_script.*
+.qmake.stash
+*.o
+*.obj
+*.exe
+*.dll
+*.user
+*.autosave
+*_resource.rc
+
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Captured runtime data
+data/
+*.pcap
+*.dat
+*.csv
+
+# IDE
+.vscode/
+.idea/
