@@ -27,11 +27,20 @@
   - 一键导出标准 `.pcap` 文件（Wireshark 100% 兼容）与 `.csv` 表格，支持实时流式写盘（`.dat`）。
 
 ---
+网络数据捕获
 <img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/e9350bb0-6e96-4659-aaa6-b594184827ad" />
 
+
+网络数据发送
 <img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/4d0d779a-f475-4428-a389-5b0d688d463e" />
 
+
+分栏模式
 <img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/39c6764b-2c56-4926-ab61-69266d3a4287" />
+
+
+中英文切换
+<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/d7f47474-f991-4f80-b956-8c7b4fcde13a" />
 
 
 
